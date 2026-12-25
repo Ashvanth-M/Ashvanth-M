@@ -1,80 +1,54 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00d4ff&height=220&section=header&text=ASHVANTH%20M&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=AI%20Builder%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Computer%20Vision&descAlignY=58&descSize=18&animation=fadeIn" alt="Ashvanth M" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:021207,45:0a3d1e,75:00a651,100:39ff14&height=260&section=header&text=ASHVANTH%20M&fontSize=72&fontColor=39ff14&fontAlignY=36&stroke=021207&strokeWidth=2&desc=%E2%9A%A1%20DOOM%20BUILDS.%20DOOM%20SHIPS.%20DOOM%20CONQUERS.%20%E2%9A%A1&descAlignY=56&descSize=20&descColor=d8ffd0&animation=fadeIn" alt="Ashvanth M - Doom theme" />
 
-<a href="https://github.com/Ashvanth-M">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=760&lines=I+build+AI+products+that+solve+real+problems;TypeScript+%2B+React+%2B+Python+%2B+Computer+Vision;From+hackathon+idea+%E2%86%92+working+product;Building+in+public%2C+one+project+at+a+time" alt="Typing intro" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=26&duration=2400&pause=800&color=39FF14&background=02120700&center=true&vCenter=true&width=900&lines=%3E+SYSTEM.BOOT%3A+AI+%2F+ML+ENGINEER+ONLINE;%3E+Software+Developer+Intern+%40+TIVOR;%3E+Smart+India+Hackathon+2025+%E2%80%94+Top+45+%2F+800%2B+Teams;%3E+Python+%C2%B7+React+%C2%B7+Node.js+%C2%B7+TensorFlow+%C2%B7+IoT;%3E+From+Chennai%2C+building+for+the+world" alt="Typing terminal" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Ashvanth-M&label=Profile%20Views&color=00d4ff&style=for-the-badge" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/Ashvanth-M?label=Followers&style=for-the-badge&color=302b63&logo=github" alt="Followers" />
+<img src="https://komarev.com/ghpvc/?username=Ashvanth-M&label=DOOM%20WATCHERS&color=00a651&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/Ashvanth-M?label=MINIONS&style=for-the-badge&color=0a3d1e&logo=github&logoColor=39ff14" alt="Followers" />
+<a href="https://www.linkedin.com/in/ashvanth"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a3d1e?style=for-the-badge&logo=linkedin&logoColor=39ff14" alt="LinkedIn" /></a>
+<img src="https://img.shields.io/badge/Chennai-India-0a3d1e?style=for-the-badge&logo=googlemaps&logoColor=39ff14" alt="Chennai, India" />
+<img src="https://img.shields.io/badge/SIH_2025-Top_45_%2F_800%2B-00a651?style=for-the-badge&logo=trophy&logoColor=white" alt="Smart India Hackathon Top 45" />
 
 </div>
 
 ---
 
-## ⚡ `whoami`
-
-```ts
-const ashvanth = {
-  role: "AI Builder & Full-Stack Developer",
-  building: "AI products for healthcare, education and agriculture",
-  focus: ["Applied AI", "Computer Vision", "EdTech", "IoT", "Product Building"],
-  stack: ["TypeScript", "React", "Python", "FastAPI", "Supabase"],
-  mindset: "Ship fast. Learn faster. Build what actually helps people.",
-};
-```
-
-> **I don't just build demos — I build systems:** idea → architecture → AI pipeline → dashboard → real users.
-
----
-
-## 🚀 Featured Builds
-
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="38%" align="center" valign="top">
 
-### 🌱 [CropXense-New](https://github.com/Ashvanth-M/CropXense-New)
-**Smart crop-sensing system**
+<img width="100%" src="https://static.klipy.com/ii/4bbcf901ea0d5dec489bd8c608d7f1fd/e9/dd/xElgmJ463rpY.gif" alt="Doctor Doom" />
 
-TypeScript application paired with an Arduino sensor node (`cropxense_node.ino`) — bringing live field data into a modern web experience.
+### 👑 `ALL HAIL DOOM`
 
-`TypeScript` `IoT` `Arduino` `Sensors`
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 [LumaPath AI](https://github.com/Ashvanth-M/Lumapath)
-**AI-assisted developmental communication screening**
-
-Guided parent-led activities, video-based behavioural signals, response-latency tracking and clinician-ready reports for early intervention.
-
-`React` `TypeScript` `MediaPipe` `Supabase`
+*The mask is green.*<br/>
+*The code is clean.*<br/>
+*The build never sleeps.*
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="62%" valign="top">
 
-### 🛡️ [Truth-Lens](https://github.com/Ashvanth-M/Truth-Lens)
-**Agentic exam-integrity operating system for India**
+## 🟢 `> whoami --doom-mode`
 
-Identity verification, on-device Live Guard, post-exam pattern investigation and audit intelligence — privacy-first, human-in-the-loop.
+```python
+class Ashvanth:
+    title    = "AI & ML Engineering Student"
+    role     = "Software Developer Intern @ TIVOR"
+    college  = "Rajalakshmi Engineering College"
+    degree   = "B.E. Artificial Intelligence & ML (2024–2028)"
+    cgpa     = 8.33
+    base     = "Chennai, India 🇮🇳"
+    weapons  = ["Python", "React", "Node.js", "TensorFlow",
+                "NLP", "IoT", "MongoDB", "TypeScript"]
+    mission  = "Build production-ready AI that solves real problems"
+```
 
-`React` `FastAPI` `OpenCV` `MediaPipe`
+> **AI & ML engineering student and Software Developer Intern at TIVOR**, with hands-on experience across full-stack development, NLP, and IoT-based ML systems — recognized at national-level hackathons for building impactful, production-ready solutions.
 
-</td>
-<td width="50%" valign="top">
-
-### 🧪 The Lab
-**Always experimenting**
-
-New ideas get prototyped fast — AI agents, vision models, sensor dashboards and whatever problem looks interesting this week.
-
-`Prototyping` `Hackathons` `Build in Public`
+⚔️ **Currently:** Engineering full-stack features on **JobReady** (React · Node.js · MongoDB), a career-readiness platform serving students across institutions — accelerating feature delivery by **30%** through agile workflows and modular component design.
 
 </td>
 </tr>
@@ -82,58 +56,134 @@ New ideas get prototyped fast — AI agents, vision models, sensor dashboards an
 
 ---
 
-## 🧰 Tech Arsenal
+
+## 🧪 DOOM'S LABORATORY — Featured Weapons
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💧 AquaMetrix — IoT Metal Pollution Detector
+🏆 **Smart India Hackathon 2025 — Top 45 / 800+ teams** (Internal Winner)
+
+IoT pipeline integrating sensor hardware with Python ML models to predict heavy-metal contamination levels with **90%+ accuracy**.
+
+`IoT` `Python` `Machine Learning` `Sensors`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎯 SkillHire AI — Intelligent Hiring Platform
+🏆 **National-level hackathon, Saveetha Engineering College** (100+ teams)
+
+NLP-driven hiring platform using TensorFlow + Python to automate candidate screening — cutting manual review effort by **40%**.
+
+`NLP` `TensorFlow` `Python` `AI Hiring`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🩺 AI-Powered Health Query Chatbot
+
+NLP chatbot built with Python + Dialogflow API, delivering symptom analysis to **50+ test users** with response times **under 2 seconds**.
+
+`Dialogflow` `NLP` `Healthcare AI`
+
+</td>
+<td width="50%" valign="top">
+
+### 🌱 [CropXense-New](https://github.com/Ashvanth-M/CropXense-New) · 🧠 [LumaPath AI](https://github.com/Ashvanth-M/Lumapath) · 🛡️ [Truth-Lens](https://github.com/Ashvanth-M/Truth-Lens)
+
+Smart crop-sensing with an Arduino node, AI developmental-communication screening, and an agentic exam-integrity OS for India.
+
+`TypeScript` `React` `MediaPipe` `FastAPI` `OpenCV`
+
+</td>
+</tr>
+</table>
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,py,fastapi,supabase,postgres,git,github,arduino,vscode&perline=13" alt="Tech stack" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe" />
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-
+<img width="420" src="https://gifdb.com/images/high/a-cartoon-character-in-a-green-cape-with-a-robotic-hand-shooting-lightning-y3st4wx43zypozz4.gif" alt="Doctor Doom lightning" />
 </div>
 
 ---
 
-## 📊 GitHub Pulse
+## ⚡ THE ARSENAL
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Ashvanth-M&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff&text_color=c9d1d9" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashvanth-M&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=c9d1d9" alt="Top languages" />
+<img src="https://skillicons.dev/icons?i=py,java,c,js,ts,react,nodejs,mongodb,tensorflow,aws,docker,git,github,linux,vscode,arduino,html,css,tailwind,vite,supabase&perline=11&theme=dark" alt="Tech arsenal" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Python-0a3d1e?style=for-the-badge&logo=python&logoColor=39ff14" alt="Python" />
+<img src="https://img.shields.io/badge/TensorFlow-0a3d1e?style=for-the-badge&logo=tensorflow&logoColor=39ff14" alt="TensorFlow" />
+<img src="https://img.shields.io/badge/React-0a3d1e?style=for-the-badge&logo=react&logoColor=39ff14" alt="React" />
+<img src="https://img.shields.io/badge/Node.js-0a3d1e?style=for-the-badge&logo=nodedotjs&logoColor=39ff14" alt="Node.js" />
+<img src="https://img.shields.io/badge/MongoDB-0a3d1e?style=for-the-badge&logo=mongodb&logoColor=39ff14" alt="MongoDB" />
+<img src="https://img.shields.io/badge/TypeScript-0a3d1e?style=for-the-badge&logo=typescript&logoColor=39ff14" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Docker-0a3d1e?style=for-the-badge&logo=docker&logoColor=39ff14" alt="Docker" />
+<img src="https://img.shields.io/badge/AWS-0a3d1e?style=for-the-badge&logo=amazonaws&logoColor=39ff14" alt="AWS" />
+
+</div>
+
+| 🧠 AI / ML | 🌐 Full-Stack & Cloud | 🔤 Languages | 🛠️ Tools |
+|---|---|---|---|
+| NLP · TensorFlow · Scikit-learn | React.js · Node.js · MongoDB | Python · Java · C | Git · GitHub · VS Code |
+| Pandas · NumPy · Dialogflow | REST APIs · HTML/CSS | JavaScript · SQL · TypeScript | Linux · Tableau · Jupyter |
+| Machine Learning · Computer Vision | AWS (basics) · Docker (basics) | — | Arduino · IoT Systems |
+
+---
+
+## 🏆 CONQUESTS
+
+- 🥇 **Top 45 / 800+ teams** — Smart India Hackathon 2025 (Internal Winner) · AquaMetrix
+- 🥈 **National-level recognition** — Saveetha Engineering College Hackathon · SkillHire AI
+- 📊 **Deloitte Australia Data Analytics Virtual Experience** (Forage, Apr 2025) — analyzed **10,000+ financial records**, Tableau dashboard improving data visibility by **30%**
+- 🎓 **93% in Class XII** Board Examinations — **School Third Rank**
+- 🚀 **30% faster feature delivery** at TIVOR through agile + modular design
+
+## 🎓 ACADEMY OF LATVERIA
+
+> **Rajalakshmi Engineering College** — B.E. in Artificial Intelligence & Machine Learning · 2024 – 2028 · **CGPA 8.33 / 10**
+>
+> Coursework: Data Structures · Machine Learning · Database Systems · Algorithms
+
+---
+
+## 📊 POWER LEVELS
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Ashvanth-M&show_icons=true&hide_border=true&bg_color=021207&title_color=39ff14&icon_color=39ff14&text_color=c8ffd8&border_color=00a651&ring_color=39ff14" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashvanth-M&layout=compact&hide_border=true&bg_color=021207&title_color=39ff14&text_color=c8ffd8&border_color=00a651" alt="Top languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=Ashvanth-M&theme=tokyonight&hide_border=true&background=0d1117&ring=00d4ff&fire=00d4ff&currStreakLabel=00d4ff" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=Ashvanth-M&hide_border=true&background=021207&border=00a651&ring=39ff14&fire=39ff14&currStreakLabel=39ff14&currStreakNum=c8ffd8&sideLabels=c8ffd8&sideNums=c8ffd8&dates=7fbf8f" alt="GitHub streak" />
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ashvanth-M&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00d4ff&line=7c3aed&point=ffffff&area=true" alt="Contribution activity graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ashvanth-M&hide_border=true&bg_color=021207&color=39ff14&line=00a651&point=d8ffd0&area=true&area_color=00a651&title_color=39ff14" alt="Contribution activity graph" />
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=Ashvanth-M&theme=matrix&no-frame=true&no-bg=true&column=7&margin-w=8" alt="GitHub trophies" />
 
 </div>
 
 ---
 
-## 🎯 Currently
-
-- 🔭 Building **AI products** that solve real-world problems
-- 🤖 Exploring **agentic AI, computer vision and on-device inference**
-- 🌱 Connecting **IoT sensors with intelligent dashboards**
-- 🏆 Turning hackathon prototypes into **real, usable platforms**
-- 💬 Ask me about **AI products, TypeScript, EdTech and building in public**
-
 <div align="center">
 
-### ⚡ Build. Ship. Learn. Repeat.
+<img width="300" src="https://media.tenor.com/BJIDeUdNG-QAAAAd/doctor-doom-1981.gif" alt="Doctor Doom" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:302b63,100:0f0c29&height=120&section=footer" alt="Footer" />
+### ⚡ DOOM DOES NOT ASK PERMISSION. DOOM BUILDS. ⚡
+
+*Open to AI/ML, full-stack and hackathon collaborations — reach me on [LinkedIn](https://www.linkedin.com/in/ashvanth).*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:39ff14,45:00a651,75:0a3d1e,100:021207&height=140&section=footer&reversal=true" alt="Doom footer" />
 
 </div>
