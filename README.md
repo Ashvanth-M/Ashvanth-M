@@ -8,7 +8,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=Ashvanth-M&label=DOOM%20WATCHERS&color=00a651&style=for-the-badge" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/Ashvanth-M?label=MINIONS&style=for-the-badge&color=0a3d1e&logo=github&logoColor=39ff14" alt="Followers" />
-<a href="https://www.linkedin.com/in/ashvanth"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a3d1e?style=for-the-badge&logo=linkedin&logoColor=39ff14" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/ashvanth-m"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a3d1e?style=for-the-badge&logo=linkedin&logoColor=39ff14" alt="LinkedIn" /></a>
 <img src="https://img.shields.io/badge/Chennai-India-0a3d1e?style=for-the-badge&logo=googlemaps&logoColor=39ff14" alt="Chennai, India" />
 <img src="https://img.shields.io/badge/SIH_2025-Top_45_%2F_800%2B-00a651?style=for-the-badge&logo=trophy&logoColor=white" alt="Smart India Hackathon Top 45" />
 
@@ -192,7 +192,7 @@ Smart crop-sensing with an Arduino node, AI developmental-communication screenin
 
 ### ⚡ DOOM DOES NOT ASK PERMISSION. DOOM BUILDS. ⚡
 
-*Open to AI/ML, full-stack and hackathon collaborations — reach me on [LinkedIn](https://www.linkedin.com/in/ashvanth).*
+*Open to AI/ML, full-stack and hackathon collaborations — reach me on [LinkedIn](https://www.linkedin.com/in/ashvanth-m).*
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:39ff14,45:00a651,75:0a3d1e,100:021207&height=140&section=footer&reversal=true" alt="Doom footer" />
 
