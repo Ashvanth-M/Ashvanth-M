@@ -172,6 +172,16 @@ Smart crop-sensing with an Arduino node, AI developmental-communication screenin
 
 <img src="https://github-profile-trophy.vercel.app/?username=Ashvanth-M&theme=matrix&no-frame=true&no-bg=true&column=7&margin-w=8" alt="GitHub trophies" />
 
+<br/>
+
+### 🐍 THE DOOM SERPENT DEVOURS MY CONTRIBUTIONS
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ashvanth-M/Ashvanth-M/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ashvanth-M/Ashvanth-M/output/github-contribution-grid-snake.svg" />
+  <img width="100%" alt="Doom snake eating my contributions" src="https://raw.githubusercontent.com/Ashvanth-M/Ashvanth-M/output/github-contribution-grid-snake-dark.svg" />
+</picture>
+
 </div>
 
 ---
